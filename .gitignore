@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+outputs/
+models/
+research/
+research_round2/
+research_round3/
+research_gui_settings.json
+*.lock
