@@ -1,0 +1,201 @@
+{
+  "limits": {
+    "hours": 8,
+    "cpu_threads": 2,
+    "max_storage_bytes": 5000000000,
+    "min_free_bytes": 10000000000,
+    "priority": "below_normal"
+  },
+  "seed": 44,
+  "validation_games": 1000,
+  "final_games": 1000,
+  "eval_batch": 32,
+  "eval_block_games": 1500,
+  "pilot_games": 500,
+  "checkpoint_games": 100,
+  "checkpoint_seconds": 90,
+  "progress_games": 50,
+  "shutdown_reserve_seconds": 60,
+  "paired_alpha": 0.01,
+  "win_tie_margin": 0.005,
+  "min_post_gain": 0.002,
+  "plateau_pairs": 5,
+  "base": {
+    "contextual": true,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "batch": 64,
+    "buffer": 50000,
+    "warmup": 2000,
+    "decay_steps": 30000,
+    "eps_end": 0.05,
+    "target_every": 1000,
+    "train_every": 4,
+    "augment": false,
+    "mine_penalty": -20,
+    "win_bonus": 100,
+    "first_reward_scale": 1,
+    "safe_scale": 1
+  },
+  "candidates": [
+    {
+      "key": "first_reward_scale",
+      "values": [
+        0.35
+      ],
+      "reason": "첫 클릭 대량 공개가 보상에 차지하는 비중 축소"
+    },
+    {
+      "key": "augment",
+      "values": [
+        true
+      ],
+      "reason": "회전·반사 시 같은 공개 숫자 제약을 학습하는지 비교"
+    },
+    {
+      "key": "mine_penalty",
+      "values": [
+        -30,
+        -12
+      ],
+      "reason": "지뢰 패널티 강도 비교"
+    },
+    {
+      "key": "win_bonus",
+      "values": [
+        150
+      ],
+      "reason": "완승에 대한 상대 보상 확대"
+    },
+    {
+      "key": "safe_scale",
+      "values": [
+        0.5
+      ],
+      "reason": "안전 칸 공개에 대한 중간 보상 축소"
+    },
+    {
+      "key": "eps_end",
+      "values": [
+        0.12,
+        0.02,
+        0.2
+      ],
+      "reason": "후반 탐험 비율 조정"
+    },
+    {
+      "key": "lr",
+      "values": [
+        0.00015,
+        0.0005,
+        8e-05
+      ],
+      "reason": "업데이트 크기 조정"
+    },
+    {
+      "key": "gamma",
+      "values": [
+        0.97,
+        0.995
+      ],
+      "reason": "장기 보상의 가중치 조정"
+    },
+    {
+      "key": "target_every",
+      "values": [
+        2000,
+        500,
+        3000
+      ],
+      "reason": "타깃 네트워크 동기화 주기 조정"
+    },
+    {
+      "key": "decay_steps",
+      "values": [
+        45000,
+        15000
+      ],
+      "reason": "탐험 감소 일정 조정"
+    },
+    {
+      "key": "batch",
+      "values": [
+        32,
+        96,
+        48
+      ],
+      "reason": "CPU 배치 크기 조정"
+    },
+    {
+      "key": "eps_end",
+      "values": [0.03, 0.01, 0.04],
+      "reason": "8방향 정책에서 후반 탐험 빈도가 검증 승률에 미치는 영향"
+    },
+    {
+      "key": "gamma",
+      "values": [0.985, 0.992],
+      "reason": "현재 8방향 정책에서 가까운 보상과 장기 보상의 비중 조정"
+    },
+    {
+      "key": "target_every",
+      "values": [600, 1600],
+      "reason": "현재 8방향 정책의 목표망 동기화 간격 조정"
+    },
+    {
+      "key": "batch",
+      "values": [80],
+      "reason": "같은 업데이트 횟수에서 리플레이 배치 크기 조정"
+    }
+  ],
+  "promotion": {
+    "1": {
+      "win": 0.8,
+      "checks": 2
+    },
+    "2": {
+      "win": 0.65,
+      "checks": 2
+    }
+  },
+  "validation_seed_base": 8000000,
+  "final_seed_base": 400000000,
+  "strict_promotion": true,
+  "bootstrap": {
+    "model": "research_round2/models/best/stage-1/s1-p02-continue.pt",
+    "checkpoint": "research_round2/models/checkpoints/resume-00000062.pt",
+    "settings": {
+      "contextual": true,
+      "lr": 0.0005,
+      "gamma": 0.99,
+      "batch": 64,
+      "buffer": 50000,
+      "warmup": 2000,
+      "decay_steps": 30000,
+      "eps_end": 0.05,
+      "target_every": 1000,
+      "train_every": 4,
+      "augment": false,
+      "mine_penalty": -20,
+      "win_bonus": 100,
+      "first_reward_scale": 1,
+      "safe_scale": 1
+    }
+  },
+  "pair_environment_steps": 6000,
+  "dihedral_pair_confirmation_games": 5000,
+  "dihedral_pair_confirmation_seed": 750000000,
+  "stagnation_research": {
+    "checks": 2,
+    "win_gain": 0.01,
+    "confirmation_games": 5000,
+    "confirmation_seed": 980000000
+  },
+  "audit_first_pair": 1000,
+  "diagnostic_selection": true,
+  "diagnostic_seed": 81000000,
+  "retain_best_on_regression": {
+    "checks": 2,
+    "win_drop": 0.03,
+    "p": 0.05
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "boards": {
+    "A": [9, 9, 10], "B": [9, 9, 13], "C": [12, 12, 18], "D": [12, 12, 23],
+    "E": [16, 16, 10], "F": [16, 16, 32], "G": [16, 16, 40],
+    "H": [16, 30, 60], "I": [16, 30, 99]
+  },
+  "baseline_games": 160,
+  "expanded_baselines": {"A": 1000, "F": 1000, "G": 1000},
+  "solver_games": 80,
+  "test_games": 160,
+  "transfer_test_boards": ["A", "C", "F", "G", "H", "I"],
+  "seeds": {"baseline": 571000000, "training": 581000000, "promotion": 591000000, "test": 601000000, "replication": 611000000},
+  "batch": 32,
+  "solver_nodes": 2500,
+  "train_cpu_seconds": 300,
+  "train_updates_per_round": 64,
+  "train_environments_per_round": 16,
+  "train_transition_steps": 768,
+  "training_exploration": 0.16,
+  "curriculum": [
+    {"board": [9, 9, 10], "win": 0.70, "opened": 0.86},
+    {"board": [10, 10, 12], "win": 0.54, "opened": 0.76},
+    {"board": [12, 12, 18], "win": 0.36, "opened": 0.67},
+    {"board": [14, 14, 24], "win": 0.22, "opened": 0.59},
+    {"board": [16, 16, 32], "win": 0.13, "opened": 0.53},
+    {"board": [16, 16, 40]}
+  ],
+  "promotion_games_per_set": 24,
+  "promotion_max_win_spread": 0.25,
+  "comparison_paired_alpha": 0.01,
+  "hours": 8
+}

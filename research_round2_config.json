@@ -1,0 +1,135 @@
+{
+  "limits": {
+    "hours": 8,
+    "cpu_threads": 2,
+    "max_storage_bytes": 5000000000,
+    "min_free_bytes": 10000000000,
+    "priority": "below_normal"
+  },
+  "seed": 43,
+  "validation_games": 1000,
+  "final_games": 1000,
+  "eval_batch": 32,
+  "eval_block_games": 3000,
+  "pilot_games": 500,
+  "checkpoint_games": 100,
+  "checkpoint_seconds": 90,
+  "progress_games": 50,
+  "shutdown_reserve_seconds": 60,
+  "paired_alpha": 0.01,
+  "win_tie_margin": 0.005,
+  "min_post_gain": 0.002,
+  "plateau_pairs": 5,
+  "base": {
+    "contextual": true,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "batch": 64,
+    "buffer": 50000,
+    "warmup": 2000,
+    "decay_steps": 30000,
+    "eps_end": 0.05,
+    "target_every": 1000,
+    "train_every": 4
+  },
+  "candidates": [
+    {
+      "key": "eps_end",
+      "values": [
+        0.12,
+        0.02,
+        0.2
+      ],
+      "reason": "후반 탐험 비율 조정"
+    },
+    {
+      "key": "contextual",
+      "values": [
+        true
+      ],
+      "reason": "공개 지뢰 밀도와 전역 특징의 효과 검증"
+    },
+    {
+      "key": "lr",
+      "values": [
+        0.00015,
+        0.0005,
+        8e-05
+      ],
+      "reason": "업데이트 크기 조정"
+    },
+    {
+      "key": "gamma",
+      "values": [
+        0.97,
+        0.995
+      ],
+      "reason": "장기 보상의 가중치 조정"
+    },
+    {
+      "key": "train_every",
+      "values": [
+        8,
+        2,
+        6
+      ],
+      "reason": "행동당 업데이트 빈도와 연산 비용 비교"
+    },
+    {
+      "key": "target_every",
+      "values": [
+        2000,
+        500,
+        3000
+      ],
+      "reason": "타깃 네트워크 동기화 주기 조정"
+    },
+    {
+      "key": "decay_steps",
+      "values": [
+        45000,
+        15000
+      ],
+      "reason": "탐험 감소 일정 조정"
+    },
+    {
+      "key": "batch",
+      "values": [
+        32,
+        96,
+        48
+      ],
+      "reason": "CPU 배치 크기 조정"
+    }
+  ],
+  "promotion": {
+    "1": {
+      "win": 0.8,
+      "checks": 2
+    },
+    "2": {
+      "win": 0.65,
+      "checks": 2
+    }
+  },
+  "validation_seed_base": 5000000,
+  "final_seed_base": 300000000,
+  "strict_promotion": true,
+  "beginner_focus_blocks": 3,
+  "bootstrap": {
+    "model": "research/models/best/stage-1/s1-p11-control.pt",
+    "checkpoint": "research/models/checkpoints/resume-00000353.pt",
+    "settings": {
+      "contextual": true,
+      "lr": 0.0005,
+      "gamma": 0.99,
+      "batch": 64,
+      "buffer": 50000,
+      "warmup": 2000,
+      "decay_steps": 30000,
+      "eps_end": 0.05,
+      "target_every": 1000,
+      "train_every": 4
+    }
+  }
+}

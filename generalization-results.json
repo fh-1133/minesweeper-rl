@@ -1,0 +1,1059 @@
+{
+  "baseline": [
+    {
+      "environment": "A",
+      "board": [
+        9,
+        9,
+        10
+      ],
+      "wins": 891,
+      "games": 1000,
+      "win_rate": 0.891,
+      "ci": [
+        0.8701675082488096,
+        0.9088399666154863
+      ],
+      "mean_safety_revealed": 0.9770422535211264
+    },
+    {
+      "environment": "B",
+      "board": [
+        9,
+        9,
+        13
+      ],
+      "wins": 91,
+      "games": 160,
+      "win_rate": 0.56875,
+      "ci": [
+        0.4912873839652816,
+        0.6429887641986365
+      ],
+      "mean_safety_revealed": 0.8914522058823525
+    },
+    {
+      "environment": "C",
+      "board": [
+        12,
+        12,
+        18
+      ],
+      "wins": 129,
+      "games": 160,
+      "win_rate": 0.80625,
+      "ci": [
+        0.738126102390117,
+        0.8600131030673362
+      ],
+      "mean_safety_revealed": 0.9745535714285711
+    },
+    {
+      "environment": "D",
+      "board": [
+        12,
+        12,
+        23
+      ],
+      "wins": 57,
+      "games": 160,
+      "win_rate": 0.35625,
+      "ci": [
+        0.28621456869575146,
+        0.43302621241605643
+      ],
+      "mean_safety_revealed": 0.8255165289256196
+    },
+    {
+      "environment": "E",
+      "board": [
+        16,
+        16,
+        10
+      ],
+      "wins": 160,
+      "games": 160,
+      "win_rate": 1.0,
+      "ci": [
+        0.9765538048284949,
+        1.0
+      ],
+      "mean_safety_revealed": 1.0
+    },
+    {
+      "environment": "F",
+      "board": [
+        16,
+        16,
+        32
+      ],
+      "wins": 653,
+      "games": 1000,
+      "win_rate": 0.653,
+      "ci": [
+        0.6229619706570872,
+        0.681867041246333
+      ],
+      "mean_safety_revealed": 0.9108080357142846
+    },
+    {
+      "environment": "G",
+      "board": [
+        16,
+        16,
+        40
+      ],
+      "wins": 168,
+      "games": 1000,
+      "win_rate": 0.168,
+      "ci": [
+        0.14610794675394784,
+        0.19243302088046083
+      ],
+      "mean_safety_revealed": 0.6624166666666669
+    },
+    {
+      "environment": "H",
+      "board": [
+        16,
+        30,
+        60
+      ],
+      "wins": 45,
+      "games": 160,
+      "win_rate": 0.28125,
+      "ci": [
+        0.217343234860214,
+        0.35541447552731964
+      ],
+      "mean_safety_revealed": 0.6802232142857141
+    },
+    {
+      "environment": "I",
+      "board": [
+        16,
+        30,
+        99
+      ],
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci": [
+        0.0,
+        0.02344619517150519
+      ],
+      "mean_safety_revealed": 0.16515748031496066
+    }
+  ],
+  "seed": 601000000,
+  "training": {
+    "control": {
+      "cpu_seconds": 300.015625,
+      "steps": 23019,
+      "updates": 5549
+    },
+    "direct": {
+      "cpu_seconds": 300.0,
+      "steps": 18124,
+      "updates": 1472
+    },
+    "curriculum": {
+      "cpu_seconds": 300.09375,
+      "steps": 15336,
+      "updates": 1408
+    },
+    "mixed": {
+      "cpu_seconds": 300.0,
+      "steps": 11723,
+      "updates": 1472
+    }
+  },
+  "comparison": [
+    {
+      "environment": "A",
+      "arm": "origin",
+      "wins": 142,
+      "games": 160,
+      "win_rate": 0.8875,
+      "ci_low": 0.8291855372862971,
+      "ci_high": 0.9276436614557864,
+      "opened_ratio": 0.9832746478873238,
+      "extra_ratio": 0.32051056338028167,
+      "mean_safe_actions": 17.25,
+      "mine_rate": 0.0064794816414686825,
+      "mine_rate_after_first": 0.006875477463712758,
+      "loss_opened_ratio": 0.8513302034428796,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "A",
+      "arm": "control",
+      "wins": 140,
+      "games": 160,
+      "win_rate": 0.875,
+      "ci_low": 0.814809889465813,
+      "ci_high": 0.9176054641555581,
+      "opened_ratio": 0.9767605633802818,
+      "extra_ratio": 0.31399647887323945,
+      "mean_safe_actions": 17.05625,
+      "mine_rate": 0.007275372862859221,
+      "mine_rate_after_first": 0.00772499034376207,
+      "loss_opened_ratio": 0.8140845070422534,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "A",
+      "arm": "direct",
+      "wins": 141,
+      "games": 160,
+      "win_rate": 0.88125,
+      "ci_low": 0.8219771441876508,
+      "ci_high": 0.9226451319940766,
+      "opened_ratio": 0.981426056338028,
+      "extra_ratio": 0.3186619718309859,
+      "mean_safe_actions": 17.69375,
+      "mine_rate": 0.006666666666666667,
+      "mine_rate_after_first": 0.007063197026022305,
+      "loss_opened_ratio": 0.8435878428465531,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "A",
+      "arm": "curriculum",
+      "wins": 141,
+      "games": 160,
+      "win_rate": 0.88125,
+      "ci_low": 0.8219771441876508,
+      "ci_high": 0.9226451319940766,
+      "opened_ratio": 0.9827464788732394,
+      "extra_ratio": 0.31998239436619713,
+      "mean_safe_actions": 17.85,
+      "mine_rate": 0.006608695652173913,
+      "mine_rate_after_first": 0.006998158379373849,
+      "loss_opened_ratio": 0.8547071905114899,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "A",
+      "arm": "mixed",
+      "wins": 142,
+      "games": 160,
+      "win_rate": 0.8875,
+      "ci_low": 0.8291855372862971,
+      "ci_high": 0.9276436614557864,
+      "opened_ratio": 0.983274647887324,
+      "extra_ratio": 0.32051056338028167,
+      "mean_safe_actions": 17.8,
+      "mine_rate": 0.00628053035589672,
+      "mine_rate_after_first": 0.0066518847006651885,
+      "loss_opened_ratio": 0.8513302034428796,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "C",
+      "arm": "origin",
+      "wins": 129,
+      "games": 160,
+      "win_rate": 0.80625,
+      "ci_low": 0.738126102390117,
+      "ci_high": 0.8600131030673362,
+      "opened_ratio": 0.9705357142857144,
+      "extra_ratio": 0.41026785714285713,
+      "mean_safe_actions": 29.86875,
+      "mine_rate": 0.006444906444906445,
+      "mine_rate_after_first": 0.006666666666666667,
+      "loss_opened_ratio": 0.8479262672811059,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "C",
+      "arm": "control",
+      "wins": 125,
+      "games": 160,
+      "win_rate": 0.78125,
+      "ci_low": 0.7110129877684279,
+      "ci_high": 0.8382985274476005,
+      "opened_ratio": 0.963045634920635,
+      "extra_ratio": 0.4027777777777777,
+      "mean_safe_actions": 29.28125,
+      "mine_rate": 0.007415254237288136,
+      "mine_rate_after_first": 0.007675438596491228,
+      "loss_opened_ratio": 0.8310657596371881,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "C",
+      "arm": "direct",
+      "wins": 127,
+      "games": 160,
+      "win_rate": 0.79375,
+      "ci_low": 0.7245262240066808,
+      "ci_high": 0.84919913633006,
+      "opened_ratio": 0.972123015873016,
+      "extra_ratio": 0.4118551587301587,
+      "mean_safe_actions": 31.15,
+      "mine_rate": 0.006577636037472593,
+      "mine_rate_after_first": 0.0067943174799258805,
+      "loss_opened_ratio": 0.8648388648388646,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "C",
+      "arm": "curriculum",
+      "wins": 132,
+      "games": 160,
+      "win_rate": 0.825,
+      "ci_low": 0.7587019750779815,
+      "ci_high": 0.8760579980605401,
+      "opened_ratio": 0.977529761904762,
+      "extra_ratio": 0.4172619047619047,
+      "mean_safe_actions": 31.5125,
+      "mine_rate": 0.005522682445759369,
+      "mine_rate_after_first": 0.005702647657841141,
+      "loss_opened_ratio": 0.8715986394557824,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "C",
+      "arm": "mixed",
+      "wins": 128,
+      "games": 160,
+      "win_rate": 0.8,
+      "ci_low": 0.7313149744396211,
+      "ci_high": 0.8546173084574759,
+      "opened_ratio": 0.9723214285714287,
+      "extra_ratio": 0.41205357142857135,
+      "mean_safe_actions": 31.025,
+      "mine_rate": 0.006405124099279423,
+      "mine_rate_after_first": 0.006617038875103391,
+      "loss_opened_ratio": 0.8616071428571427,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "F",
+      "arm": "origin",
+      "wins": 105,
+      "games": 160,
+      "win_rate": 0.65625,
+      "ci_low": 0.579767901721218,
+      "ci_high": 0.7254051622876866,
+      "opened_ratio": 0.9109375,
+      "extra_ratio": 0.46263950892857136,
+      "mean_safe_actions": 47.19375,
+      "mine_rate": 0.007231133315803313,
+      "mine_rate_after_first": 0.0073865162503357505,
+      "loss_opened_ratio": 0.7409090909090912,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "F",
+      "arm": "control",
+      "wins": 92,
+      "games": 160,
+      "win_rate": 0.575,
+      "ci_low": 0.49752656892273883,
+      "ci_high": 0.6489565018015353,
+      "opened_ratio": 0.8642578125,
+      "extra_ratio": 0.41595982142857146,
+      "mean_safe_actions": 41.55,
+      "mine_rate": 0.01012507444907683,
+      "mine_rate_after_first": 0.010372178157413058,
+      "loss_opened_ratio": 0.6806066176470589,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "F",
+      "arm": "direct",
+      "wins": 113,
+      "games": 160,
+      "win_rate": 0.70625,
+      "ci_low": 0.6315031760687836,
+      "ci_high": 0.7713252684229707,
+      "opened_ratio": 0.9217075892857143,
+      "extra_ratio": 0.47340959821428596,
+      "mean_safe_actions": 50.56875,
+      "mine_rate": 0.00577537478495945,
+      "mine_rate_after_first": 0.005891200802206066,
+      "loss_opened_ratio": 0.7334726443768999,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "F",
+      "arm": "curriculum",
+      "wins": 115,
+      "games": 160,
+      "win_rate": 0.71875,
+      "ci_low": 0.6445855244726805,
+      "ci_high": 0.7826567651397861,
+      "opened_ratio": 0.9191964285714285,
+      "extra_ratio": 0.47089843750000016,
+      "mean_safe_actions": 50.2875,
+      "mine_rate": 0.0055617352614015575,
+      "mine_rate_after_first": 0.005673937712772664,
+      "loss_opened_ratio": 0.7126984126984128,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "F",
+      "arm": "mixed",
+      "wins": 115,
+      "games": 160,
+      "win_rate": 0.71875,
+      "ci_low": 0.6445855244726805,
+      "ci_high": 0.7826567651397861,
+      "opened_ratio": 0.9281529017857142,
+      "extra_ratio": 0.4798549107142859,
+      "mean_safe_actions": 50.85,
+      "mine_rate": 0.005500550055005501,
+      "mine_rate_after_first": 0.00561027303328762,
+      "loss_opened_ratio": 0.7445436507936509,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "G",
+      "arm": "origin",
+      "wins": 36,
+      "games": 160,
+      "win_rate": 0.225,
+      "ci_low": 0.16718260299010437,
+      "ci_high": 0.29571280435422354,
+      "opened_ratio": 0.721585648148148,
+      "extra_ratio": 0.3964988425925926,
+      "mean_safe_actions": 38.825,
+      "mine_rate": 0.019570707070707072,
+      "mine_rate_after_first": 0.020077720207253884,
+      "loss_opened_ratio": 0.6407556750298689,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "G",
+      "arm": "control",
+      "wins": 24,
+      "games": 160,
+      "win_rate": 0.15,
+      "ci_low": 0.10291845645016233,
+      "ci_high": 0.2134938801698913,
+      "opened_ratio": 0.6468460648148151,
+      "extra_ratio": 0.32175925925925936,
+      "mean_safe_actions": 30.0,
+      "mine_rate": 0.027552674230145867,
+      "mine_rate_after_first": 0.02847571189279732,
+      "loss_opened_ratio": 0.5845247821350765,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "G",
+      "arm": "direct",
+      "wins": 56,
+      "games": 160,
+      "win_rate": 0.35,
+      "ci_low": 0.2803979974382879,
+      "ci_high": 0.4266358611131637,
+      "opened_ratio": 0.8319444444444448,
+      "extra_ratio": 0.5068576388888887,
+      "mean_safe_actions": 57.69375,
+      "mine_rate": 0.011140867702196036,
+      "mine_rate_after_first": 0.011335149863760219,
+      "loss_opened_ratio": 0.7414529914529916,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "G",
+      "arm": "curriculum",
+      "wins": 58,
+      "games": 160,
+      "win_rate": 0.3625,
+      "ci_low": 0.29204439482073724,
+      "ci_high": 0.4394033088514268,
+      "opened_ratio": 0.8465277777777779,
+      "extra_ratio": 0.5214409722222222,
+      "mean_safe_actions": 59.35,
+      "mine_rate": 0.010627214002917275,
+      "mine_rate_after_first": 0.01080737444373808,
+      "loss_opened_ratio": 0.7592592592592599,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "G",
+      "arm": "mixed",
+      "wins": 52,
+      "games": 160,
+      "win_rate": 0.325,
+      "ci_low": 0.2572675472298113,
+      "ci_high": 0.40093862108021555,
+      "opened_ratio": 0.8364872685185192,
+      "extra_ratio": 0.5114004629629629,
+      "mean_safe_actions": 56.55,
+      "mine_rate": 0.011795543905635648,
+      "mine_rate_after_first": 0.01200533570475767,
+      "loss_opened_ratio": 0.7577589163237313,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "H",
+      "arm": "origin",
+      "wins": 44,
+      "games": 160,
+      "win_rate": 0.275,
+      "ci_low": 0.21170123738751562,
+      "ci_high": 0.34884955043966187,
+      "opened_ratio": 0.6436309523809524,
+      "extra_ratio": 0.3354315476190476,
+      "mean_safe_actions": 46.79375,
+      "mine_rate": 0.01525713534131264,
+      "mine_rate_after_first": 0.015585113529490796,
+      "loss_opened_ratio": 0.5084564860426929,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "H",
+      "arm": "control",
+      "wins": 40,
+      "games": 160,
+      "win_rate": 0.25,
+      "ci_low": 0.1892994022761924,
+      "ci_high": 0.3224236953095602,
+      "opened_ratio": 0.6279166666666665,
+      "extra_ratio": 0.31971726190476185,
+      "mean_safe_actions": 43.20625,
+      "mine_rate": 0.01706242001990616,
+      "mine_rate_after_first": 0.017459624618070713,
+      "loss_opened_ratio": 0.5038888888888892,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "H",
+      "arm": "direct",
+      "wins": 90,
+      "games": 160,
+      "win_rate": 0.5625,
+      "ci_low": 0.4850602128197586,
+      "ci_high": 0.6370090127838032,
+      "opened_ratio": 0.8647470238095238,
+      "extra_ratio": 0.5565476190476191,
+      "mean_safe_actions": 87.73125,
+      "mine_rate": 0.00496207556532218,
+      "mine_rate_after_first": 0.00501900050190005,
+      "loss_opened_ratio": 0.6908503401360544,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "H",
+      "arm": "curriculum",
+      "wins": 97,
+      "games": 160,
+      "win_rate": 0.60625,
+      "ci_low": 0.5289051905524178,
+      "ci_high": 0.6786124929736372,
+      "opened_ratio": 0.9052827380952382,
+      "extra_ratio": 0.5970833333333331,
+      "mean_safe_actions": 94.00625,
+      "mine_rate": 0.004171080508474576,
+      "mine_rate_after_first": 0.004215738758029978,
+      "loss_opened_ratio": 0.7594482237339379,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "H",
+      "arm": "mixed",
+      "wins": 84,
+      "games": 160,
+      "win_rate": 0.525,
+      "ci_low": 0.44794660704821093,
+      "ci_high": 0.6008810831932139,
+      "opened_ratio": 0.8408184523809525,
+      "extra_ratio": 0.5326190476190475,
+      "mean_safe_actions": 82.23125,
+      "mine_rate": 0.005743217713292526,
+      "mine_rate_after_first": 0.005813508758509906,
+      "loss_opened_ratio": 0.6648809523809526,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "I",
+      "arm": "origin",
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.02344619517150519,
+      "opened_ratio": 0.16272965879265094,
+      "extra_ratio": 0.05587270341207349,
+      "mean_safe_actions": 6.48125,
+      "mine_rate": 0.1336675020885547,
+      "mine_rate_after_first": 0.15429122468659595,
+      "loss_opened_ratio": 0.16272965879265094,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "I",
+      "arm": "control",
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.02344619517150519,
+      "opened_ratio": 0.1578576115485565,
+      "extra_ratio": 0.05100065616797902,
+      "mean_safe_actions": 5.5125,
+      "mine_rate": 0.15355086372360843,
+      "mine_rate_after_first": 0.18140589569160998,
+      "loss_opened_ratio": 0.1578576115485565,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "I",
+      "arm": "direct",
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.02344619517150519,
+      "opened_ratio": 0.2696522309711286,
+      "extra_ratio": 0.1627952755905512,
+      "mean_safe_actions": 28.56875,
+      "mine_rate": 0.033819488480236734,
+      "mine_rate_after_first": 0.03500328155764603,
+      "loss_opened_ratio": 0.2696522309711286,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "I",
+      "arm": "curriculum",
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.02344619517150519,
+      "opened_ratio": 0.33252952755905507,
+      "extra_ratio": 0.22567257217847764,
+      "mean_safe_actions": 43.775,
+      "mine_rate": 0.02233389168062535,
+      "mine_rate_after_first": 0.022844089091947458,
+      "loss_opened_ratio": 0.33252952755905507,
+      "certainly_safe_missed": 0
+    },
+    {
+      "environment": "I",
+      "arm": "mixed",
+      "wins": 0,
+      "games": 160,
+      "win_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.02344619517150519,
+      "opened_ratio": 0.21879921259842514,
+      "extra_ratio": 0.11194225721784774,
+      "mean_safe_actions": 18.69375,
+      "mine_rate": 0.050777530942557915,
+      "mine_rate_after_first": 0.053493814777666335,
+      "loss_opened_ratio": 0.21879921259842514,
+      "certainly_safe_missed": 0
+    }
+  ],
+  "replication": {
+    "candidate": "curriculum",
+    "train_seed": 611000000,
+    "test_seed": 612000000,
+    "results": {
+      "control": {
+        "A": {
+          "games": 160,
+          "wins": 143,
+          "win_rate": 0.89375,
+          "win_ci": [
+            0.8364379048857311,
+            0.9325982164167086
+          ],
+          "safe_cells": 71,
+          "seconds": 5.046999999998661,
+          "losses_by_phase": {
+            "early": 2,
+            "middle": 3,
+            "late": 12
+          },
+          "failure_patterns": {
+            "frontier": 16,
+            "isolated": 1
+          },
+          "opened": 69.48125,
+          "first_opened": 44.69375,
+          "extra_opened": 24.7875,
+          "opened_ratio": 0.9786091549295775,
+          "extra_ratio": 0.3491197183098592,
+          "actions": 18.025,
+          "reward": 156.73125,
+          "mean_safe_actions": 17.91875,
+          "mine_rate": 0.005894590846047157,
+          "mine_rate_after_first": 0.006240822320117474,
+          "loss_opened_ratio": 0.7986743993371994,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "C": {
+          "games": 160,
+          "wins": 122,
+          "win_rate": 0.7625,
+          "win_ci": [
+            0.6908943322868297,
+            0.8217964152481301
+          ],
+          "safe_cells": 126,
+          "seconds": 15.796999999998661,
+          "losses_by_phase": {
+            "early": 4,
+            "middle": 6,
+            "late": 28
+          },
+          "failure_patterns": {
+            "frontier": 37,
+            "isolated": 1
+          },
+          "opened": 118.8875,
+          "first_opened": 67.6125,
+          "extra_opened": 51.275,
+          "opened_ratio": 0.9435515873015872,
+          "extra_ratio": 0.4069444444444444,
+          "actions": 30.48125,
+          "reward": 190.3875,
+          "mean_safe_actions": 30.24375,
+          "mine_rate": 0.0077916752101701865,
+          "mine_rate_after_first": 0.008055967776128896,
+          "loss_opened_ratio": 0.7623224728487888,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "F": {
+          "games": 160,
+          "wins": 108,
+          "win_rate": 0.675,
+          "win_ci": [
+            0.5990613789197846,
+            0.7427324527701887
+          ],
+          "safe_cells": 224,
+          "seconds": 40.28099999999904,
+          "losses_by_phase": {
+            "early": 9,
+            "middle": 10,
+            "late": 33
+          },
+          "failure_patterns": {
+            "frontier": 34,
+            "isolated": 18
+          },
+          "opened": 202.3,
+          "first_opened": 96.025,
+          "extra_opened": 106.275,
+          "opened_ratio": 0.9031249999999998,
+          "extra_ratio": 0.47444196428571433,
+          "actions": 48.90625,
+          "reward": 263.3,
+          "mean_safe_actions": 48.58125,
+          "mine_rate": 0.006645367412140575,
+          "mine_rate_after_first": 0.0067840834964122635,
+          "loss_opened_ratio": 0.7019230769230771,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "G": {
+          "games": 160,
+          "wins": 25,
+          "win_rate": 0.15625,
+          "win_ci": [
+            0.10813126408910952,
+            0.22048799509130035
+          ],
+          "safe_cells": 216,
+          "seconds": 33.95300000000134,
+          "losses_by_phase": {
+            "early": 24,
+            "middle": 45,
+            "late": 66
+          },
+          "failure_patterns": {
+            "frontier": 81,
+            "isolated": 54
+          },
+          "opened": 147.16875,
+          "first_opened": 67.06875,
+          "extra_opened": 80.1,
+          "opened_ratio": 0.6813368055555558,
+          "extra_ratio": 0.37083333333333335,
+          "actions": 38.13125,
+          "reward": 145.91875,
+          "mean_safe_actions": 37.2875,
+          "mine_rate": 0.022127520078675626,
+          "mine_rate_after_first": 0.022723447231105875,
+          "loss_opened_ratio": 0.6223251028806587,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "H": {
+          "games": 160,
+          "wins": 51,
+          "win_rate": 0.31875,
+          "win_ci": [
+            0.2515198079520845,
+            0.3944794377975862
+          ],
+          "safe_cells": 420,
+          "seconds": 85.125,
+          "losses_by_phase": {
+            "early": 20,
+            "middle": 43,
+            "late": 46
+          },
+          "failure_patterns": {
+            "isolated": 52,
+            "frontier": 57
+          },
+          "opened": 304.15,
+          "first_opened": 141.33125,
+          "extra_opened": 162.81875,
+          "opened_ratio": 0.7241666666666664,
+          "extra_ratio": 0.3876636904761906,
+          "actions": 55.8375,
+          "reward": 322.4,
+          "mean_safe_actions": 55.15625,
+          "mine_rate": 0.012200582046115961,
+          "mine_rate_after_first": 0.012423068155915203,
+          "loss_opened_ratio": 0.5951070336391434,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "I": {
+          "games": 160,
+          "wins": 0,
+          "win_rate": 0.0,
+          "win_ci": [
+            0.0,
+            0.02344619517150519
+          ],
+          "safe_cells": 381,
+          "seconds": 13.7970000000023,
+          "losses_by_phase": {
+            "early": 138,
+            "middle": 22,
+            "late": 0
+          },
+          "failure_patterns": {
+            "isolated": 119,
+            "frontier": 41
+          },
+          "opened": 69.45,
+          "first_opened": 44.14375,
+          "extra_opened": 25.30625,
+          "opened_ratio": 0.18228346456692907,
+          "extra_ratio": 0.06642060367454068,
+          "actions": 9.425,
+          "reward": 49.45,
+          "mean_safe_actions": 8.425,
+          "mine_rate": 0.10610079575596817,
+          "mine_rate_after_first": 0.11869436201780416,
+          "loss_opened_ratio": 0.18228346456692907,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        }
+      },
+      "curriculum": {
+        "A": {
+          "games": 160,
+          "wins": 141,
+          "win_rate": 0.88125,
+          "win_ci": [
+            0.8219771441876508,
+            0.9226451319940766
+          ],
+          "safe_cells": 71,
+          "seconds": 5.235000000000582,
+          "losses_by_phase": {
+            "early": 2,
+            "middle": 4,
+            "late": 13
+          },
+          "failure_patterns": {
+            "frontier": 19
+          },
+          "opened": 69.2625,
+          "first_opened": 44.69375,
+          "extra_opened": 24.56875,
+          "opened_ratio": 0.9755281690140845,
+          "extra_ratio": 0.3460387323943662,
+          "actions": 18.20625,
+          "reward": 155.0125,
+          "mean_safe_actions": 18.0875,
+          "mine_rate": 0.006522485410230003,
+          "mine_rate_after_first": 0.006901561932437341,
+          "loss_opened_ratio": 0.793921423276501,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "C": {
+          "games": 160,
+          "wins": 118,
+          "win_rate": 0.7375,
+          "win_ci": [
+            0.6643294227646624,
+            0.7995336345288727
+          ],
+          "safe_cells": 126,
+          "seconds": 14.0,
+          "losses_by_phase": {
+            "early": 7,
+            "middle": 8,
+            "late": 27
+          },
+          "failure_patterns": {
+            "frontier": 40,
+            "isolated": 2
+          },
+          "opened": 116.30625,
+          "first_opened": 67.6125,
+          "extra_opened": 48.69375,
+          "opened_ratio": 0.9230654761904761,
+          "extra_ratio": 0.3864583333333331,
+          "actions": 30.30625,
+          "reward": 184.80625,
+          "mean_safe_actions": 30.04375,
+          "mine_rate": 0.008661579707156114,
+          "mine_rate_after_first": 0.008957133717210493,
+          "loss_opened_ratio": 0.7069160997732427,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "F": {
+          "games": 160,
+          "wins": 119,
+          "win_rate": 0.74375,
+          "win_ci": [
+            0.6709441826005733,
+            0.8051257972533179
+          ],
+          "safe_cells": 224,
+          "seconds": 53.70300000000134,
+          "losses_by_phase": {
+            "early": 6,
+            "middle": 7,
+            "late": 28
+          },
+          "failure_patterns": {
+            "frontier": 39,
+            "isolated": 2
+          },
+          "opened": 209.51875,
+          "first_opened": 96.025,
+          "extra_opened": 113.49375,
+          "opened_ratio": 0.9353515625000004,
+          "extra_ratio": 0.5066685267857143,
+          "actions": 53.4375,
+          "reward": 278.76875,
+          "mean_safe_actions": 53.18125,
+          "mine_rate": 0.0047953216374269,
+          "mine_rate_after_first": 0.004886769964243146,
+          "loss_opened_ratio": 0.7477134146341465,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "G": {
+          "games": 160,
+          "wins": 50,
+          "win_rate": 0.3125,
+          "win_ci": [
+            0.24578642435252984,
+            0.3880058988367847
+          ],
+          "safe_cells": 216,
+          "seconds": 52.53100000000268,
+          "losses_by_phase": {
+            "early": 16,
+            "middle": 26,
+            "late": 68
+          },
+          "failure_patterns": {
+            "frontier": 97,
+            "isolated": 13
+          },
+          "opened": 172.15625,
+          "first_opened": 67.06875,
+          "extra_opened": 105.0875,
+          "opened_ratio": 0.7970196759259262,
+          "extra_ratio": 0.48651620370370363,
+          "actions": 56.50625,
+          "reward": 189.65625,
+          "mean_safe_actions": 55.81875,
+          "mine_rate": 0.012166795708439333,
+          "mine_rate_after_first": 0.012385992568404459,
+          "loss_opened_ratio": 0.7047558922558925,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "H": {
+          "games": 160,
+          "wins": 100,
+          "win_rate": 0.625,
+          "win_ci": [
+            0.5478816833078074,
+            0.6962567678993162
+          ],
+          "safe_cells": 420,
+          "seconds": 147.375,
+          "losses_by_phase": {
+            "early": 3,
+            "middle": 10,
+            "late": 47
+          },
+          "failure_patterns": {
+            "frontier": 56,
+            "isolated": 4
+          },
+          "opened": 389.91875,
+          "first_opened": 141.33125,
+          "extra_opened": 248.5875,
+          "opened_ratio": 0.9283779761904762,
+          "extra_ratio": 0.5918749999999998,
+          "actions": 96.40625,
+          "reward": 444.91875,
+          "mean_safe_actions": 96.03125,
+          "mine_rate": 0.0038897893030794164,
+          "mine_rate_after_first": 0.003930560104814936,
+          "loss_opened_ratio": 0.8090079365079366,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        },
+        "I": {
+          "games": 160,
+          "wins": 0,
+          "win_rate": 0.0,
+          "win_ci": [
+            0.0,
+            0.02344619517150519
+          ],
+          "safe_cells": 381,
+          "seconds": 74.65599999999904,
+          "losses_by_phase": {
+            "early": 90,
+            "middle": 60,
+            "late": 10
+          },
+          "failure_patterns": {
+            "isolated": 40,
+            "frontier": 120
+          },
+          "opened": 123.29375,
+          "first_opened": 44.14375,
+          "extra_opened": 79.15,
+          "opened_ratio": 0.3236056430446193,
+          "extra_ratio": 0.20774278215223102,
+          "actions": 42.69375,
+          "reward": 103.29375,
+          "mean_safe_actions": 41.69375,
+          "mine_rate": 0.02342263211828429,
+          "mine_rate_after_first": 0.02398441013341328,
+          "loss_opened_ratio": 0.3236056430446193,
+          "certainly_safe_missed": 0,
+          "failure_diagnosis": {}
+        }
+      }
+    }
+  }
+}
